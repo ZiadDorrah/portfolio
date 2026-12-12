@@ -14,23 +14,27 @@ const skills = [
   "React",
   "Next.js",
   "TypeScript",
+  "JavaScript",
   "Node.js",
-  "Spring Boot",
-  "GraphQL",
+  "Express",
+  "Python",
+  "Odoo",
   "PostgreSQL",
+  "MySQL",
   "MongoDB",
   "Redis",
-  "Docker",
-  "AWS",
-  "Vercel",
-  "Tailwind CSS",
   "Prisma",
-  "Jest",
-  "Cypress",
-  "Figma",
-  "Git",
+  "Tailwind CSS",
+  "Docker",
+  "Linux",
+  "Nginx",
+  "AWS",
+  "Terraform",
   "GitHub Actions",
+  "Git",
 ];
+
+const CV_URL = `${import.meta.env.BASE_URL}Ziad_Dorrah_CV_Web_Odoo_Developer.pdf`;
 
 // Random positions and timings for the background dots, generated once per
 // page load so they stay put if the Hero re-renders.
@@ -74,7 +78,7 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • React Specialist
+                Web Developer • React · Next.js · Odoo
               </span>
             </div>
 
@@ -90,20 +94,25 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Ziad Dorrah — a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
+                Hi, I'm Ziad Dorrah — a web developer building with React,
+                Next.js and TypeScript up front and Node.js and Python behind
+                it. At Measuresoft I build and run the Odoo ERP used daily by
+                150+ employees.
               </p>
             </div>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
+              <Button size="lg" href="#contact">
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
-              <AnimatedBorderButton>
+              <AnimatedBorderButton
+                href={CV_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Download className="w-5 h-5" />
-                <a href="https://drive.google.com/file/d/1cbkWq3SBXG-MK4fph2brN3YTiOq4P01k/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download CV</a>
+                Download CV
               </AnimatedBorderButton>
             </div>
 
@@ -147,7 +156,7 @@ export const Hero = () => {
                   <div className="flex items-center gap-3">
                     <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
                     <span className="text-sm font-medium">
-                      Available for work
+                      Open to opportunities
                     </span>
                   </div>
                 </div>

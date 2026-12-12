@@ -12,12 +12,14 @@ export const Button = ({
     default: "px-6 py-3 text-base",
     lg: "px-8 py-4 text-lg",
   };
-  const classes = `${baseClasses} ${sizeClasses[size]} ${className}`;
+  // With an href the button renders as a link, so the whole button is clickable.
+  const Tag = props.href ? "a" : "button";
+  const classes = `${baseClasses} ${sizeClasses[size]} ${Tag === "a" ? "inline-block" : ""} ${className}`;
   return (
-    <button className={classes} {...props}>
+    <Tag className={classes} {...props}>
       <span className="relative flex items-center justify-center gap-2">
         {children}
       </span>
-    </button>
+    </Tag>
   );
 };

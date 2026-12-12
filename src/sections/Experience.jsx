@@ -1,41 +1,40 @@
 const experiences = [
   {
-    period: "3/2026 - Present",
-    role: "Software Engineer - ERP System Developer & Web Developer",
-    company: "Measuresoft",
+    period: "Feb 2026 – Present",
+    role: "Web Developer",
+    company: "Measuresoft Information Technology · Full-time",
     description:
-      "Responsible for the entire Odoo system of the company, in addition to the company's website and dashboard projects for collecting data from PLC pumps.",
-    technologies: ["Odoo", "Python", "React", "Tailwind"],
+      "Build and run the company's multi-company Odoo 17 ERP, used daily by 150+ employees: 39 custom modules in Python, JavaScript (OWL) and XML for accounting, HR and payroll, purchasing and logistics, with finance dashboards and Excel reports. Built the frontend of ESP-HMI, a real-time pump-monitoring dashboard fed by a Siemens PLC, and run the production server: Ubuntu, Nginx with HTTPS, PostgreSQL, automated backups and one-command deployments.",
+    technologies: ["Odoo 17", "Python", "JavaScript (OWL)", "PostgreSQL", "React", "Linux", "Nginx"],
     current: true,
   },
   {
-    period: "12/2026 - 3/2026",
-    role: "Software Engineer - ERP System Developer",
+    period: "Dec 2025 – Feb 2026",
+    role: "Software Engineer – ERP System Developer",
     company: "Menoufia University Hospitals",
     description:
-      "Responsible for the digital transformation of the university hospitals in Menoufia and responsible for the entire hospital system.",
+      "Responsible for the complete hospital system during the digital transformation of Menoufia University Hospitals, working with Oracle, Siemens systems and ERP software.",
     technologies: ["Oracle", "Siemens", "ERP Systems"],
     current: false,
   },
   {
-    period: "2020 — 2026",
-    role: "Junior Frontend Engineer",
-    company: "Upwork",
+    period: "2021 – 2025",
+    role: "Freelance Web Developer",
+    company: "Upwork and direct clients · Remote",
     description:
-      "As a Junior Frontend Engineer, I built responsive and high-performance web interfaces using modern frontend technologies. I worked on creating reusable components, improving UI/UX, and delivering fast, scalable applications.",
-    technologies: ["React", "TypeScript", "Next.js", "Tailwind"],
+      "Delivered websites and landing pages for international clients: 4 completed Upwork jobs with 5.0-star feedback and repeat work from a returning client. Built responsive single-page apps with React and Tailwind CSS, landing pages with HTML, CSS and Bootstrap, and shipped urgent updates and localization for a live game-studio website.",
+    technologies: ["React", "TypeScript", "Next.js", "Tailwind CSS", "Bootstrap"],
     current: false,
   },
   {
-    period: "2023 — 2025",
+    period: "2022 – 2023",
     role: "Frontend Instructor",
-    company: "Independent Frontend Instructor",
+    company: "Private tutoring · Remote",
     description:
-      "As a Frontend Instructor, I guided students through understanding and applying core frontend development concepts. I created structured lessons, built hands-on projects, and helped learners gain real-world practical skills.",
-    technologies: ["HTML", "CSS", "JavaScript", "Bootstrap", "Tailwind"],
+      "Taught HTML, CSS and JavaScript to 50+ students and guided them through building their first portfolio websites.",
+    technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     current: false,
   },
-
 ];
 
 export const Experience = () => {
@@ -71,8 +70,8 @@ export const Experience = () => {
             className="text-muted-foreground
            animate-fade-in animation-delay-200"
           >
-            A timeline of my professional growth, from curious beginner to
-            junior engineer leading teams and building products at scale.
+            A timeline of my professional growth, from freelance projects and
+            teaching to building and running a company-wide ERP.
           </p>
         </div>
 

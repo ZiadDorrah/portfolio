@@ -1,28 +1,55 @@
-import { Code2, Lightbulb, Rocket, Users } from "lucide-react";
+import { Award, Boxes, Code2, GraduationCap, Server, Users } from "lucide-react";
 
 const highlights = [
   {
     icon: Code2,
-    title: "Clean Code",
+    title: "Full-Stack Web",
     description:
-      "Writing maintainable, scalable code that stands the test of time.",
+      "React, Next.js and TypeScript up front; Node.js, Express and Python behind it.",
   },
   {
-    icon: Rocket,
-    title: "Performance",
+    icon: Boxes,
+    title: "Odoo ERP",
     description:
-      "Optimizing for speed and delivering lightning-fast user experiences.",
+      "39 custom Odoo 17 modules for accounting, HR and payroll, purchasing and logistics.",
+  },
+  {
+    icon: Server,
+    title: "Servers & DevOps",
+    description:
+      "Ubuntu, Nginx, Docker, AWS and Terraform, with backups and hardening built in.",
   },
   {
     icon: Users,
-    title: "Collaboration",
-    description: "Working closely with teams to bring ideas to life.",
+    title: "Teaching",
+    description: "Taught HTML, CSS and JavaScript to 50+ students.",
+  },
+];
+
+const credentials = [
+  {
+    icon: GraduationCap,
+    title: "B.Sc. in Computer Science – Software Engineering",
+    org: "Menoufia University · GPA 3.48",
+    date: "2020 – 2024",
   },
   {
-    icon: Lightbulb,
-    title: "Innovation",
-    description:
-      "Staying ahead with the latest technologies and best practices.",
+    icon: Award,
+    title: "DevOps Track",
+    org: "Route Academy",
+    date: "Jul 2026 – Present",
+  },
+  {
+    icon: Award,
+    title: "Software Engineering & Database Management Certificate",
+    org: "Ministry of Defense – Chemical Warfare Department",
+    date: "Dec 2025",
+  },
+  {
+    icon: Award,
+    title: "Full Stack Web Development – Summer Training",
+    org: "ITI (Information Technology Institute)",
+    date: "2 certificates",
   },
 ];
 
@@ -49,22 +76,24 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 3 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+                I'm a web developer with 3+ years of experience building web
+                applications end to end, from the database to the interface. I
+                started out freelancing for international clients on Upwork,
+                where every job closed with 5.0-star feedback, and teaching
+                HTML, CSS and JavaScript to 50+ students.
               </p>
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+                Since February 2026 I've worked full-time at Measuresoft,
+                developing and running a multi-company Odoo 17 ERP used daily
+                by 150+ employees, plus the Linux server it runs on. Before that
+                I worked on the digital transformation of Menoufia University
+                Hospitals as an ERP system developer.
               </p>
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                Outside work I build my own products, like Tabee, a
+                clinic-management platform, and I'm in Route Academy's DevOps
+                track, building AWS infrastructure with Terraform and shipping
+                apps with Docker.
               </p>
             </div>
 
@@ -77,23 +106,47 @@ export const About = () => {
             </div>
           </div>
 
-          {/* Right Column - Hilights */}
-          <div className="grid sm:grid-cols-2 gap-6">
-            {highlights.map((item, idx) => (
-              <div
-                key={idx}
-                className="glass p-6 rounded-2xl animate-fade-in"
-                style={{ animationDelay: `${(idx + 1) * 100}ms` }}
-              >
-                <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 hover:bg-primary/20">
-                  <item.icon className="w-6 h-6 text-primary" />
+          {/* Right Column - Highlights, education and certificates */}
+          <div className="space-y-6">
+            <div className="grid sm:grid-cols-2 gap-6">
+              {highlights.map((item, idx) => (
+                <div
+                  key={idx}
+                  className="glass p-6 rounded-2xl animate-fade-in"
+                  style={{ animationDelay: `${(idx + 1) * 100}ms` }}
+                >
+                  <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center mb-4 hover:bg-primary/20">
+                    <item.icon className="w-6 h-6 text-primary" />
+                  </div>
+                  <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
+                  <p className="text-sm text-muted-foreground">
+                    {item.description}
+                  </p>
                 </div>
-                <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+              ))}
+            </div>
+
+            <div className="glass p-6 rounded-2xl animate-fade-in animation-delay-500">
+              <h3 className="text-sm font-medium tracking-wider uppercase text-secondary-foreground mb-4">
+                Education & Certificates
+              </h3>
+              <ul className="space-y-4">
+                {credentials.map((item, idx) => (
+                  <li key={idx} className="flex gap-3">
+                    <item.icon className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+                    <div className="flex-1 min-w-0">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+                        <span className="font-medium text-sm">{item.title}</span>
+                        <span className="text-xs text-primary whitespace-nowrap">
+                          {item.date}
+                        </span>
+                      </div>
+                      <p className="text-xs text-muted-foreground">{item.org}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </div>
